@@ -39,7 +39,7 @@ export const codingProjectData: CodingProject[] = [
         id: 123,
         slug: "jammming",
         title: "Jammming",
-        mainImage: "/images/websites/JammingSite.jpg",
+        mainImage: "/images/websites/JammmingSite.jpg",
         description: "A web-app for creating music playlists and save them to spotify.",
         text: ["The main functionality is searching for songs by title, artist or album title with the help of the Spotify API and adding songs from the results-list to a custom playlist",
             "The user can give the playlist a unique name and add it to their Spotify account. No duplicate songs can be added."],
