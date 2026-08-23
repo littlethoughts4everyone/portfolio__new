@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Footer() {
     return (
@@ -8,9 +9,9 @@ export default function Footer() {
             <div className="flex flex-col">
                 <h4 className="font-black mb-2">Contact:</h4>
                 <div className="flex gap-4">
-                    <Image src="/images/logos/linked-in-icon.png" alt="linkedin-icon" width={50} height={50} className="transition duration-700 ease-in hover:border-2"/>
-                    <Image src="/images/logos/github-icon.png" alt="github-icon" width={50} height={50} className="transition duration-700 ease-in hover:border-2"/>
-                    <Image src="/images/logos/gmail-icon.png" alt="gmail-icon" width={50} height={50} className="transition duration-700 ease-in hover:border-2"/>
+                    <Link href="www.linkedin.com/in/manuel-weiher-2883b815a"><Image src="/images/logos/linked-in-icon.png" alt="linkedin-icon" width={50} height={50} className="transition duration-700 ease-in hover:border-2"/></Link>
+                    <Link href="https://github.com/littlethoughts4everyone"><Image src="/images/logos/github-icon.png" alt="github-icon" width={50} height={50} className="transition duration-700 ease-in hover:border-2"/></Link>
+                    <Link href="mailto:your-email@example.com"><Image src="/images/logos/gmail-icon.png" alt="gmail-icon" width={50} height={50} className="transition duration-700 ease-in hover:border-2"/></Link>
                 </div>
             </div>
         </div>
